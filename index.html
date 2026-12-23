@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self' file:; style-src 'self' file:; img-src 'self' file: data:; base-uri 'none'; form-action 'none'">
+<meta name="referrer" content="no-referrer">
+<title>Portofolio Isa Fazil hanafi</title>
+<link rel="stylesheet" href="style.css">
+<script src="script.js" defer></script>
+</head>
+<body>
+<div class="progress" id="progress"></div>
+<div class="bg" aria-hidden="true"><i></i><i></i><i></i></div>
+
+<header class="nav glass">
+  <a href="#beranda" class="brand">Isa Fazil Hanafi</a>
+  <button id="menuBtn" class="menu-btn" aria-expanded="false" aria-controls="menu">Menu</button>
+  <nav id="menu">
+    <a href="#tentang">Tentang</a><a href="#keahlian">Keahlian</a><a href="#sekolah">Sekolah</a><a href="#organisasi">Organisasi</a><a href="#prestasi">Prestasi</a><a href="#karya">Karya</a><a href="#kontak">Kontak</a>
+  </nav>
+  <button id="themeBtn">Mode gelap</button>
+</header>
+
+<main>
+  <section id="beranda" class="hero">
+    <div class="intro">
+    <h1>Halo, saya<br>Isa Fazil Hanafi</h1>
+    <p>Saya <span id="typing">desainer web</span></p>
+    <a class="btn" href="#karya">Lihat karya</a>
+    </div>
+    <div class="photo">
+      <img src="asset/foto.png" alt="Foto Nama Kamu" data-fallback="Taruh foto.png di folder ini">
+    </div>
+  </section>
+
+  <section id="tentang" class="glass card reveal">
+    <h2>Tentang saya</h2>
+    <p>Saya Fazil, siswa Teknik Komputer dan Jaringan (TKJ) di SMK Muhammadiyah Lemahabang dengan minat besar di persimpangan antara teknologi dan desain kreatif.<br><br>Latar belakang TKJ melatih saya untuk berpikir terstruktur, analitis, dan solutif dalam menangani tantangan teknis. Sementara itu, pengalaman di ekstrakurikuler Multimedia membentuk kepekaan saya terhadap estetika visual. Kombinasi keduanya membantu saya menciptakan proyek yang tidak hanya andal secara sistem, tetapi juga komunikatif secara visual.</p>
+  </section>
+
+  <section id="keahlian" class="reveal">
+    <h2>Keahlian</h2>
+    <ul class="skills">
+      <li class="glass">HTML <progress max="100" value="40"></progress></li>
+      <li class="glass">CSS <progress max="100" value="30"></progress></li>
+      <li class="glass">JavaScript <progress max="100" value="40"></progress></li>
+      <li class="glass">Desain <progress max="100" value="75"></progress></li>
+      <li class="glass">Fotografi <progress max="100" value="85"></progress></li>
+      <li class="glass">Editing <progress max="100" value="80"></progress></li>
+      <li class="glass">Service HP/Laptop <progress max="100" value="55"></progress></li>
+      <li class="glass">Mikrotik <progress max="100" value="45"></progress></li>
+      <li class="glass">Cisco <progress max="100" value="45"></progress></li>
+      <li class="glass">Linux <progress max="100" value="48"></progress></li>
+    </ul>
+  </section>
+
+  <section id="sekolah">
+    <h2 class="reveal">Riwayat sekolah</h2>
+    <ol class="timeline">
+      <li class="glass reveal"><img class="logo" src="asset/sekolah-1.png" alt="SDN CITEKO 02" data-fallback="SDN"><div><h3>SDN CITEKO 02</h3><small>2017 - lulus</small></div></li>
+      <li class="glass reveal"><img class="logo" src="asset/sekolah-2.png" alt="MTsN 6 CIREBON" data-fallback="MTsN"><div><h3>MTsN 6 CIREBON</h3><small>2022 - lulus</small></div></li>
+      <li class="glass reveal"><img class="logo" src="asset/sekolah-3.png" alt="SMK MUHAMMADIYAH LEMAHABANG" data-fallback="SMK"><div><h3>SMK MUHAMMADIYAH LEMAHABANG</h3><small>2025 - sekarang</small></div></li>
+    </ol>
+  </section>
+
+  <section id="organisasi">
+    <h2 class="reveal">Ekstrakurikuler</h2>
+    <ol class="timeline">
+      <li class="glass reveal"><img class="logo" src="asset/ekskul-1.png" alt="MULTIMEDIA" data-fallback="E1"><div><h3>MULTIMEDIA</h3><small>2025-2028</small><p>Fotografi</p></div></li>
+    </ol>
+  </section>
+
+  <section id="prestasi">
+    <h2 class="reveal">Prestasi</h2>
+    <p class="count reveal"><b id="total">0</b> prestasi</p>
+    <div class="filters">
+      <button data-filter="semua" aria-pressed="true">Semua</button>
+      <button data-filter="kelas" aria-pressed="false">Juara kelas</button>
+      <button data-filter="lomba" aria-pressed="false">Lomba</button>
+    </div>
+    <div class="grid">
+      <article class="glass card award reveal" data-type="kelas"><span aria-hidden="true">★</span><h3>Juara 1 kelas</h3><p>Kelas dan tahun ajaran.</p><button class="cert-btn" data-cert="sertifikat-1.jpg">Lihat sertifikat</button></article>
+      <article class="glass card award reveal" data-type="lomba"><span aria-hidden="true">★</span><h3>Juara lomba</h3><p>Nama lomba, tingkat, dan tahun.</p><button class="cert-btn" data-cert="sertifikat-2.jpg">Lihat sertifikat</button></article>
+      <article class="glass card award reveal" data-type="lomba"><span aria-hidden="true">★</span><h3>Juara harapan</h3><p>Nama lomba, tingkat, dan tahun.</p><button class="cert-btn" data-cert="sertifikat-3.jpg">Lihat sertifikat</button></article>
+    </div>
+  </section>
+
+  <section id="karya" class="reveal">
+    <h2>Karya</h2>
+    <div class="filters">
+      <button data-filter="semua" aria-pressed="true">Semua</button>
+      <button data-filter="web" aria-pressed="false">Web</button>
+      <button data-filter="desain" aria-pressed="false">Desain</button>
+    </div>
+    <div class="grid">
+      <article class="glass card project" data-type="web"><h3>Website sekolah</h3><p>Deskripsi singkat proyekmu.</p></article>
+      <article class="glass card project" data-type="desain"><h3>Poster acara</h3><p>Deskripsi singkat proyekmu.</p></article>
+      <article class="glass card project" data-type="web"><h3>Aplikasi kuis</h3><p>Deskripsi singkat proyekmu.</p></article>
+    </div>
+  </section>
+
+  <section id="kontak" class="glass card reveal">
+    <h2>Kontak</h2>
+    <p>Punya ide atau proyek? Kirimi saya email.</p>
+    <a class="btn" href="mailto:emailkamu@example.com">Kirim email</a>
+    <button id="copyBtn" data-email="emailkamu@example.com">Salin email</button>
+  </section>
+</main>
+<button id="topBtn" class="glass" aria-label="Kembali ke atas">↑</button>
+<dialog id="certBox" class="glass" aria-label="Bukti sertifikat">
+  <img id="certImg" alt="Foto sertifikat">
+  <p id="certMsg" hidden></p>
+  <button id="certClose">Tutup</button>
+</dialog>
+<footer>© <span id="year">2026</span>Isa Fazil Hanafi</footer>
+</body>
+</html>
